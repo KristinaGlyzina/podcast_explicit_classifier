@@ -1,0 +1,18 @@
+{
+  "target_mapping": {
+    "explicit": 1,
+    "clean": -1
+  },
+  "best_validation_accuracy": 0.9444444444444444,
+  "best_gd_params": {
+    "loss": "logistic",
+    "lr": 0.01,
+    "l1": 0.0,
+    "l2": 0.0
+  },
+  "test_accuracy_gd": 0.9416666666666667,
+  "test_accuracy_ridge": 0.9416666666666667,
+  "best_ridge_lambda": 0.0,
+  "n_rows": 483,
+  "n_features": 9
+}
